@@ -9,7 +9,7 @@ description: |
   Project：https://github.com/v2rayA/v2rayA
 license: AGPL-3.0-only
 source-code: https://github.com/v2rayA/v2rayA.git
-website: https://v2raya.org/en/
+website: https://github.com/v2rayA/v2rayA
 platforms:
   amd64:
     build-on: amd64
